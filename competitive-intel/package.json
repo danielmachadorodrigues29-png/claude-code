@@ -1,0 +1,20 @@
+{
+  "name": "competitive-intel-photo-restoration",
+  "version": "1.0.0",
+  "description": "Motor de Inteligência Competitiva — Facebook Ads Library para Restauração de Fotos",
+  "main": "run.js",
+  "scripts": {
+    "start": "node run.js",
+    "scrape": "node run.js --only-scrape",
+    "analyze": "node run.js --only-analyze",
+    "report": "node run.js --only-report"
+  },
+  "dependencies": {
+    "apify-client": "^2.9.3",
+    "@anthropic-ai/sdk": "^0.24.3",
+    "dotenv": "^16.4.5",
+    "chalk": "^4.1.2",
+    "ora": "^5.4.1",
+    "open": "^8.4.2"
+  }
+}
